@@ -21,7 +21,6 @@ If you are using [GNU screen](https://www.gnu.org/software/screen/), make sure t
 
 # Client
 ## IRSSI
-##### UTF-8
 ```
 /set term_charset utf-8
 /set recode_autodetect_utf8 ON
@@ -30,19 +29,6 @@ If you are using [GNU screen](https://www.gnu.org/software/screen/), make sure t
 /set recode_transliterate ON
 /set recode ON
 ```
-
-##### Flooding
-###### Global
-```
-/set cmd_queue_speed 0msec (global)
-/set cmds_max_at_once 0 (global)
-```
-###### Network Specific
-```
-/network add -cmdmax 0 -cmdspeed 0msec <network_name>
-```
-
-Note: Change 0 to 10 for safe flood rates on networks like EFNet.
 
 ## HexChat/xChat
 ##### UTF-8
@@ -72,32 +58,5 @@ color_14 = 7f7f 7f7f 7f7f
 color_15 = d2d2 d2d2 d2d2
 ```
 
-##### Flooding
-```
-/set net_throttle 0
-```
-
 ## WeeChat
 UTF-8 is enabled by default on Weechat.
-
-##### Flooding
-###### Global
-```
-/set irc.server_default.anti_flood_prio_high 0
-/set irc.server_default.anti_flood_prio_low 0
-```
-
-###### Network Specific
-```
-/set irc.server.<network_name>.anti_flood_prio_high 0
-/set irc.server.<network_name>.anti_flood_prio_low 0
-```
-
-**Note:** Change 0 to 2 for safe flood rates on networks like EFNet.
-
-## ZNC
-##### Flooding
-```
-/msg *controlpanel setnetwork floodburst $me $network 0
-/msg *controlpanel setnetwork floodrate $me $network 0
-```
