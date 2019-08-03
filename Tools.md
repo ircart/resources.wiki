@@ -29,9 +29,9 @@ Intro here
 ***
 
 ### Resources
-### Art Packs
+#### Art Packs
 
-#### ANSI Art Packs
+###### ANSI Art Packs
 | Pack | Description |
 | ---- | ----------- |
 | [Blocktronics](https://github.com/blocktronics/artpacks) | Archive of ANSI art from [blocktronics](http://blocktronics.org/) |
@@ -39,7 +39,7 @@ Intro here
 
 **Note:** These will not work on IRC unless they are converted into IRC art! *(see [Tools/Convert](#))*
 
-#### IRC Art Packs
+###### IRC Art Packs
 | Pack | Description |
 | ---- | ----------- |
 | [IRCArt](https://github.com/ircart/ircart) | Massive collection of organized IRC art *(**#scroll** on [SuperNETs](https://supernets.org/))* |
@@ -50,10 +50,10 @@ Intro here
 
 **Note:** The [IRCArt](https://github.com/ircart/ircart) repository listed above contains all the art from the other packs, has been heavily organized, and is constantly being updated with new art.
 
-## Bots
+#### Bots
 - [Scroll]()
 
-## Convert
+#### Convert
 | Name | Description |
 | ---- | ----------- |
 | [a2m]() | ok |
@@ -61,7 +61,7 @@ Intro here
 | [irc2html](https://ircart.github.io/irc2html/) | Convert IRC art into HTML |
 | [img2term](https://github.com/wwared/img2term) | ok |
 
-## Drawing
+#### Drawing
 ##### Software
 | Name | Description |
 | ---- | ----------- |
