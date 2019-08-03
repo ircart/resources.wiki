@@ -62,7 +62,7 @@ Intro here
 | [img2term](https://github.com/wwared/img2term) | ok |
 
 #### Drawing
-##### Software
+###### Software
 | Name | Description |
 | ---- | ----------- |
 | [ACiDDraw](http://www.acid.org/apps/apps.html) | Old school ANSI art drawing tool |
@@ -70,7 +70,7 @@ Intro here
 | [IRC-Paint](https://github.com/wwared/IRC-Paint) | MS-Paint style program to draw IRC art *(archived)* |
 | [PabloDraw](http://picoe.ca/products/pablodraw/) | Old school ANSI art drawing tool |
 
-##### Web Based
+###### Web Based
 | Name | Description |
 | ---- | ----------- |
 | [asciiblaster](https://asdf.us/asciiblaster/) | Draw IRC/ANSI art from your browser |
