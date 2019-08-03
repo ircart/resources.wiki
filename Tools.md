@@ -18,6 +18,17 @@ Intro here
 - [Websites](#websites)
 - [IRC Channels](#irc-channels)
 
+***
+
+### Information
+
+***
+
+### Setup
+
+***
+
+### Resources
 ### Art Packs
 
 #### ANSI Art Packs
@@ -65,3 +76,14 @@ Intro here
 | [asciiblaster](https://asdf.us/asciiblaster/) | Draw IRC/ANSI art from your browser |
 | [asciimaker](https://ircart.github.io/asciimaker/)| Draw IRC art from your browser |
 | [bashfill](https://max.io/bash.html)| Draw art for your terminal |
+
+***
+
+### Websites
+
+***
+
+### IRC Channels
+- **##ascii** on [Freenode](https://freenode.net/)
+- **#mircart** on [EFNet](http://efnet.org/)
+- **#scroll** on [SuperNETs](https://supernets.org/)
