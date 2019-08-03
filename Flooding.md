@@ -1,8 +1,8 @@
 ## IRSSI
 ###### Global
 ```
-/set cmd_queue_speed 0msec (global)
-/set cmds_max_at_once 0 (global)
+/set cmd_queue_speed 0msec
+/set cmds_max_at_once 0
 ```
 ###### Network Specific
 ```
