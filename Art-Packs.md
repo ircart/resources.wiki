@@ -1,4 +1,6 @@
-## ANSI Art
+### Art Packs
+
+#### ANSI Art Packs
 | Pack | Description |
 | ---- | ----------- |
 | [Blocktronics](https://github.com/blocktronics/artpacks) | Archive of ANSI art from [blocktronics](http://blocktronics.org/) |
@@ -6,9 +8,7 @@
 
 **Note:** These will not work on IRC unless they are converted into IRC art! *(see [Tools/Convert](#))*
 
-***
-
-## IRC Art
+#### IRC Art Packs
 | Pack | Description |
 | ---- | ----------- |
 | [IRCArt](https://github.com/ircart/ircart) | Massive collection of organized IRC art *(**#scroll** on [SuperNETs](https://supernets.org/))* |
