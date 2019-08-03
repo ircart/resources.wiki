@@ -84,6 +84,8 @@ Intro here
 ***
 
 ### IRC Channels
-- **##ascii** on [Freenode](https://freenode.net/)
-- **#mircart** on [EFNet](http://efnet.org/)
-- **#scroll** on [SuperNETs](https://supernets.org/)
+| Channel | Network |
+| ------- | ------- |
+| **##ascii** | [Freenode](https://freenode.net/) |
+| **#mircart** | [EFNet](http://efnet.org/) |
+| **#scroll** | [SuperNETs](https://supernets.org/) |
