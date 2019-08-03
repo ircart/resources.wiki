@@ -1,5 +1,3 @@
-# Art Packs
-
 | Pack | Description |
 | ---- | ----------- |
 | [IRCArt](https://github.com/ircart/ircart) | Massive collection of organized IRC art *(**#scroll** on [SuperNETs](https://supernets.org/))* |
